@@ -1,0 +1,13 @@
+[project]
+name = "trying-ruff-and-black"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">3.13"
+dependencies = []
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "C90"]
+
+[tool.ruff.format]
+quote-style = "double"
